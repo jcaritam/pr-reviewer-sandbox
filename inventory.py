@@ -139,7 +139,7 @@ class Inventory:
             total_units += item.quantity
             total_value += item.unit_price * item.quantity
             category_totals[item.category] = (
-                category_totals.get(item.category, 0) + item.quantity
+                category_totals.get(item.category, 0) + 1
             )
 
         return InventoryReport(
